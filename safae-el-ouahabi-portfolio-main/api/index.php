@@ -791,7 +791,7 @@ p{margin:0 0 1em}
 
     <p>
       &copy; <span id="year">2026</span> Safae El Ouahabi.
-      All rights reserved.
+      All rightsreserved.
     </p>
 
     <ul class="socials" aria-label="Social links">
